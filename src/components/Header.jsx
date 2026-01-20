@@ -1,10 +1,10 @@
-import chefClaudeLogo from "../assets/images/claude.png";
+import robotLogo from "../assets/images/robot.png";
 
 export default function Header() {
   return (
     <header>
-      <img src={chefClaudeLogo} />
-      <h1>Chef Claude</h1>
+      <img src={robotLogo} />
+      <h1>RobotCook</h1>
     </header>
   );
 }
