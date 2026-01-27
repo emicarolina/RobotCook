@@ -98,3 +98,8 @@ ul.ingredients-list > li {
   font-size: 0.875rem;
   cursor: pointer;
 }
+
+.shiny-text {
+  display: inline-block;
+  font-size: 2rem;
+}
